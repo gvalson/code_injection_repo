@@ -1,6 +1,3 @@
 # code_injection_repo
 
-
-This is a trigger for the Inter job...
-
-here is for demo
+I'm modifying the README.md file to trigger `inter.yml`
